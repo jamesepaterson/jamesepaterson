@@ -1,11 +1,11 @@
 <!-- Banner Ribbon -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=James%20E.%20Paterson%20%7C%20Scientist&fontSize=40" alt="Scientist Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=James%20E.%20Paterson%20%7C%20Research%20Scientist&fontSize=40" alt="Scientist Banner" />
 </p>
 
 <!-- About / Tagline -->
 <p align="center">
-  👨‍🔬 Quantitative ecologist & conservation biologist studying biodiversity and conservation interventions.
+  👨‍🔬 Hi there! I'm a quantitative ecologist and conservation biologist studying biodiversity and conservation interventions.
 </p>
 
 ---
@@ -36,13 +36,12 @@ Here are a few areas of focus in my research:
 
 ---
 
-## 📝 Selected Publications
+## 📝 Select Recent Publications
 
-A snapshot of recent peer-reviewed work:
-
-- *Paterson JE et al.* — Camera traps vs ground surveys for waterfowl estimates (2025), *Wildlife Society Bulletin*  
-- *Paterson JE et al.* — Species distribution modelling for Canadian prairie biodiversity (2024), *Biological Conservation*  
-- *Paterson JE et al.* — Digital methods for quantifying colouration in wild populations (2024), *MethodsX*  
-- *Paterson JE et al.* — pH variability in semi-aquatic frogs (2025), *Conservation Physiology*
+- *Pidwerbesky et al.* — Camera traps vs ground surveys for waterfowl estimates (2025), *Wildlife Society Bulletin*  
+- *Paterson et al.* — Species distribution modelling for Canadian prairie biodiversity (2024), *Biological Conservation*
+- *Stewart et al.* - Factors affecting resilience in created tidal marshes (2024) *Wetlands*
+- *Paterson et al.* — Digital methods for quantifying colouration in wild populations (2023), *Conservation Science and Practice*  
+- *Nkwonta et al.* — pH variability in semi-aquatic frogs (2025), *Conservation Physiology*
 
 ---
