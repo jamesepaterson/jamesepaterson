@@ -41,7 +41,6 @@ Here are a few areas of focus in my research:
 - *Pidwerbesky et al.* — Camera traps vs ground surveys for waterfowl estimates (2025), *Wildlife Society Bulletin*  
 - *Paterson et al.* — Species distribution modelling for Canadian prairie biodiversity (2024), *Biological Conservation*
 - *Stewart et al.* - Factors affecting resilience in created tidal marshes (2024) *Wetlands*
-- *Paterson et al.* — Digital methods for quantifying colouration in wild populations (2023), *Conservation Science and Practice*  
-- *Nkwonta et al.* — pH variability in semi-aquatic frogs (2025), *Conservation Physiology*
-
+- *Paterson et al.* — Digital methods for quantifying colouration in wild populations (2023), *Conservation Science and Practice*
+  
 ---
